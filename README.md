@@ -54,7 +54,7 @@ The notebook includes several small-scale evaluations:
 | Zero-shot sentiment baseline | 67% accuracy |
 | Custom sentiment prompt | 63% accuracy |
 | Valid JSON outputs | 93% across 15 reviews |
-| Reply policy checks | 0/5 passed |
+| Reply policy checks | The initial implementation did not consistently satisfy the predefined policy requirements |
 
 The results highlighted areas requiring improvement, particularly sentiment classification, consistent formatting of generated replies, and resistance to prompt injection.
 
